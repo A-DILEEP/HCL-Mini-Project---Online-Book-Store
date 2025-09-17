@@ -1,0 +1,154 @@
+:root{ 
+    --bg:#0f172a; --panel:#111827; 
+    --text:#f8fafc; --muted:#94a3b8; 
+    --primary:#22c55e; 
+    --danger:#ef4444; 
+}
+
+*{ 
+    box-sizing:border-box; 
+}
+
+body{ 
+    margin:0; 
+    font-family:system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    Ubuntu,
+    Cantarell,
+    Noto Sans,
+    sans-serif; 
+    background:var(--bg); 
+    color:var(--text); 
+}
+
+.container{ 
+    max-width:1100px; 
+    margin:0 auto; 
+    padding: 1rem; 
+}
+
+header{ 
+    display:flex; 
+    align-items:center; 
+    justify-content:space-between; 
+    gap:1rem; 
+    margin-bottom:1rem; 
+}
+
+nav a{ 
+    color:var(--text); 
+    text-decoration:none; 
+    margin-right:1rem; 
+
+}
+
+.panel{ 
+    background:var(--panel); 
+    border:1px solid #1f2937; 
+    border-radius:8px; 
+    padding:1rem; 
+}
+
+.input, select{ 
+    width:100%; 
+    padding:.6rem .7rem; 
+    border-radius:6px; 
+    border:1px solid #334155; 
+    background:#0b1220; 
+    color:var(--text);
+ }
+
+.btn{ 
+    padding:.55rem .9rem; 
+    border-radius:6px; 
+    border:1px solid #334155; 
+    background:#0b1220; 
+    color:var(--text); 
+    cursor:pointer; 
+}
+
+.btn.primary{ 
+    background:var(--primary); 
+    border-color:transparent; 
+    color:#052e16; 
+    font-weight:600; 
+}
+
+.btn.danger{
+     background:var(--danger); 
+     border-color:transparent;
+      color:#fff; 
+    }
+
+.grid{ 
+    display:grid; 
+    gap:1rem; 
+}
+
+.grid.cols-2{ 
+    grid-template-columns:repeat(2,1fr); 
+}
+
+.table{ 
+    width:100%; 
+    border-collapse:collapse; 
+}
+
+.table th,.table td{ 
+    border-bottom:1px solid #1f2937; 
+    padding:.6rem; 
+    text-align:left; 
+}
+
+.badge{ 
+    display:inline-block; 
+    padding:.2rem .5rem; 
+    border-radius:999px; 
+    font-size:.8rem; 
+    border:1px solid #334155; 
+}
+
+.filters{ 
+    display:flex;
+     gap:.5rem; 
+     flex-wrap:wrap; 
+    }
+
+.actions{ 
+    display:flex; 
+    gap:.5rem; 
+}
+
+.pager{
+     display:flex; 
+     gap:.5rem; 
+     align-items:center; 
+     justify-content:flex-end; 
+    }
+
+.row{ 
+    transition: background .12s ease;
+ }
+
+.row:hover{ 
+    background:#0b1220; 
+}
+
+.hint{ 
+    color:var(--muted); 
+    font-size:.9rem; 
+}
+
+.toast{ 
+    position:fixed; 
+    right:16px; 
+    bottom:16px; 
+    background:#0b1220; 
+    color:var(--text); 
+    border:1px solid #334155; 
+    padding:.7rem 1rem; 
+    border-radius:8px; 
+    box-shadow:0 6px 18px rgba(0,0,0,.3); 
+}
